@@ -1,0 +1,60 @@
+:root {
+  --main-color: #1f6f78;
+  --light-color: #eef6f6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+section, header {
+  scroll-margin-top: 60px;
+}
+
+.accent {
+  color: var(--main-color);
+}
+
+.light-bg {
+  background-color: var(--light-color);
+}
+
+.nav-link:hover {
+  color: var(--main-color);
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+}
+
+
+.btn-main {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--main-color);
+  --bs-btn-border-color: var(--main-color);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #175359;
+  --bs-btn-hover-border-color: #175359;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #175359;
+}
+
+
+.profile-img {
+  width: 320px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 8px solid var(--main-color);
+  padding: 8px;
+  background-color: #fff;
+}
+
+footer {
+  background-color: var(--main-color);
+  color: #fff;
+}
